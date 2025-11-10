@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+<body>
+    <header class="title-header">
+        <h1 id="header-title">Todo List</h1>
+    </header>
+    <div class="container">
+        <div class="sidebar-one">
+            <div class="wrapper">
+                <header class="calendar-header">
+                    <p class="current-date"></p>
+                    <div class="icons">
+                        <span id="prev" class="material-symbols-rounded">chevron_left</span>
+                        <span id="next" class="material-symbols-rounded">chevron_right</span>
+                    </div>
+                </header>
+                <div class="calendar"></div>
+                <ul class="weeks cal-order">
+                    <li>Sun</li>
+                    <li>Mon</li>
+                    <li>Tue</li>
+                    <li>Wed</li>
+                    <li>Thu</li>
+                    <li>Fri</li>
+                    <li>Sat</li>
+                </ul>
+                <ul class="days cal-order">
+                </ul>
+            </div>
+        </div>
+        <div class="sidebar-two">
+            <h1 class="big-project">Projects</h1>
+            <div id="the-new-project"></div>
+            <button class="project-button-creator" id="creator-button">Add Project</button>
+            <button class="button-home" id="back-home-button">Home</button>
+        </div>
+        <div class="header-main">
+            <div id="home-main">
+                <h1 id="home-title">Home</h1>
+                <div id="container"></div>
+            </div>
+            <div id="todo-list-input">
+                <h1 class="user-output"></h1>
+                <form id="new-form-signup" class="signup-form" method="post">
+                    <label for="title-input" id="title-task-label">Title:</label>
+                    <input type="text" id="title-input" name="title" required>
+                    <label for="task-input" id="task-label">Description:</label>
+                    <input type="text" id="task-input" name="description" required>
+                    <label for="date-input" id="task-date">Due Date:</label>
+                    <input type="date" class="" id="date-input" name="date" required>
+                    <label for="priority-input" id="">Priority:</label>
+                    <select id="priority-input" name="priority" required>
+                        <option value="" disabled>-- Select Priority -</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                    <div id="list-input-buttons">
+                        <button class="newTodo" type="submit">Enter new todo</button>
+                    </div>
+                </form>
+                    <button class="deleteNameBtn">Delete</button>
+            </div>
+            <div id="todo-list">
+            </div>
+        </div>
+        <main>
+            <div id="content">
+            </div>
+        </main>
+    </div>
+</body>
+</html>

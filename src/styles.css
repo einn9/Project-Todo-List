@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100%;
+}
+
+#home-main, #header-title, .big-project {
+  color: rgb(41, 41, 41);
+  font-size: 2rem;
+}
+
+#home-main {
+  color: #cddd70;
+}
+
+#header-title {
+  background-color: rgb(222, 244, 247);
+  text-align: center;
+}
+
+.container {
+  display: grid;
+  height: 100%;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.sidebar-one, .sidebar-two {
+  background-color: #8551E0
+}
+
+.sidebar-one {
+    grid-row: 1/2;
+    grid-column: 1/3;
+}
+
+.sidebar-two {
+    grid-row: 2/2;
+    grid-column: 1/3;
+}
+
+.header-main {
+    grid-row: 1/3;
+    grid-column: 2/4;
+    background-color: #4788A8;
+    margin-left: 10px;
+}
+
+.wrapper {
+  width: 450px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+  margin-top: 5px;
+  margin-left: 2.5px;
+}
+
+.wrapper header {
+  display: flex;
+  align-items: center;
+  padding: 25px 30px 10px;
+  justify-content: space-between;
+}
+
+input, textarea, select {
+    font-size: 12px;    
+    padding: 2px 5px;   
+    height: 25px;       
+    box-sizing: border-box; 
+}
+
+.main-buttons {
+    display: block;    
+    margin-bottom: 5px;  
+    width: 100%;
+}
+
+
+header .icons{
+  display: flex;
+}
+
+header .icons span{
+  height: 38px;
+  width: 38px;
+  margin: 0 1px;
+  cursor: pointer;
+  color: #878787;
+  text-align: center;
+  line-height: 38px;
+  font-size: 1.9rem;
+  user-select: none;
+  border-radius: 50%;
+}
+
+.icons span:last-child{
+  margin-right: -10px;
+}
+
+header .icons span:hover{
+  background: #f2f2f2;
+}
+
+header .current-date {
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.calendar {
+  padding: 5px;
+}
+
+.days {
+  margin-bottom: 20px;
+}
+
+.days li{
+  z-index: 1;
+  cursor: pointer;
+  position: relative;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.days li::before{
+  position: absolute;
+  content: "";
+  left: 50%;
+  top: 50%;
+  height: 40px;
+  width: 40px;
+  z-index: -1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.days li.active::before{
+  background: #9B59B6;
+}
+.days li:not(.active):hover::before{
+  background: #f2f2f2;
+}
+
+.days li.inactive{
+  color: #aaa;
+}
+
+.days li.active{
+  color: #fff;
+}
+
+.cal-order {
+  display: flex;
+  list-style: none;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.cal-order li{
+  width: calc(100% / 7)
+}
+
+button {
+  display: block;
+  padding: 5px;   
+  border: none;
+}
+
+form label {
+  display: block;
+  margin-top: 2px; 
+}
+
+form input, form select{
+  background-color: rgb(235, 235, 186);
+}
+
+#detail-butn {
+  color: rgb(48, 46, 46);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+#home-main, #todo-list, #todo-list-input {
+  margin-left: 5px;
+}
+
+form {
+  color: rgb(48, 46, 46);
+  font-size: 1.25rem;
+}
+
+#title-input {
+  font-size: 12px;
+}
+
+.sidebar-two > button, #form-submit-button {
+  background-color: #fff;
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #0f1111;
+  cursor: pointer;
+  display: inline-block;
+  font-size: 14.5px;
+  line-height: 21px;
+  padding: 0 10px 0 11px;
+  outline: none;
+}
+
+.sidebar-two > button, #form-submit-button:hover {
+  background-color: #f7fafa;
+}
+
+#submit {
+  background-color: rgb(135, 199, 135);
+}
+
+#cancel {
+  background-color: rgb(214, 132, 132);
+}
+
+.project-container {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+}
+
+.project-btn {
+  width: auto;
+}
+
+.delete-btn {
+  display: flex;
+  font-size: 0.8rem;   
+  cursor: pointer;
+  background: none;
+}
+
+
+#priority-input {
+    color: black; 
+}
+
+
+.priority-1 {
+    background-color:  rgb(214, 132, 132);
+}
+
+.priority-2 {
+    background-color: #dfc69a;
+}
+
+.priority-3 {
+    background-color: rgb(135, 199, 135);
+}
+
+.priority-1, .priority-2, .priority-3 {
+  font-size: 1rem;
+  color: black;
+  padding-left: 0.25rem;
+  padding-bottom: 0.5rem;
+}
+
+#list-input-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+#change-todo-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+#project-container {
+  display: flex;
+  align-items: center;
+  gap: 2px; 
+}
+
+#projects-div {
+  display: flex;
+  gap: 2px; 
+}
